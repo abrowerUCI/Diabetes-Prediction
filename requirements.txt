@@ -12,9 +12,7 @@ scikit-learn==1.9.1
 
 # Visualization
 matplotlib==3.11.2
-
-# Automatic differentiation and neural networks
-torch==2.15.0
+seaborn
 
 # Data loading
 ucimlrepo
