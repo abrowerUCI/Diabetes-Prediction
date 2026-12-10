@@ -2,7 +2,7 @@
 
 I used 21 CDC health indicators to predict whether a person has diabetes or prediabetes, and to see whether chronic conditions or lifestyle indicators carry more of that signal. The [data](https://archive.ics.uci.edu/dataset/891/cdc+diabetes+health+indicators) is the CDC Diabetes Health Indicators dataset from the UC Irvine Machine Learning Repository (BRFSS 2014).
 
-[Video](https://drive.google.com/file/d/19kd_ebLLxtfKdbAQDvBNrLmYt5Sao9aO/view?usp=sharing)
+[Video](https://drive.google.com/file/d/1-dboCKTdm4ZE9ra2yE4tSO3m-6CilL1Z/view?usp=sharing)
 
 ## The Question
 
